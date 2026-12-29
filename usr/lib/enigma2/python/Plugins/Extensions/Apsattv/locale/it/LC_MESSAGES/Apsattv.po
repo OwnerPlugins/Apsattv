@@ -36,7 +36,7 @@ msgid "Error checking version: %s"
 msgstr "Errore durante il controllo della versione: %s"
 
 msgid "Exit"
-msgstr "Uscita"
+msgstr "Esci"
 
 msgid "Export"
 msgstr "Esportare"
@@ -48,13 +48,13 @@ msgid "Please install SubSupport Plugins"
 msgstr "Installa i plugin SubSupport"
 
 msgid "Remove Bouquet"
-msgstr "Rimuovi Mazzo"
+msgstr "Rimuovi bouquet"
 
 msgid "Remove all APSATTV Favorite Bouquet?"
 msgstr "Rimuovere tutto il bouquet preferito di APSATTV?"
 
 msgid "Search"
-msgstr "Ricerca"
+msgstr "Cerca"
 
 msgid "Update"
 msgstr "Aggiornamento"

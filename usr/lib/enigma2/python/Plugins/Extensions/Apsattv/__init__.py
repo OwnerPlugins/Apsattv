@@ -12,7 +12,7 @@ __license__ = "GPL-v2"
 __version__ = "1.7"
 
 PluginLanguageDomain = 'Apsattv'
-PluginLanguagePath = 'Extensions/Apsattv/res/locale'
+PluginLanguagePath = 'Extensions/Apsattv/locale'
 host22 = 'aHR0cDovL3d3dy5hcHNhdHR2LmNvbS9zdHJlYW1zLmh0bWw='
 
 

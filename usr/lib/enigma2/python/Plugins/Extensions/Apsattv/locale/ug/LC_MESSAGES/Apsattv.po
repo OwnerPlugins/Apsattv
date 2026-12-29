@@ -26,13 +26,13 @@ msgid "Congrats! You already have the latest version..."
 msgstr "مۇبارەك بولسۇن! سىزدە ئەڭ يېڭى نەشرى بار ..."
 
 msgid "Do you want to install update ( %s ) now?"
-msgstr "ھازىر يېڭىلاش (% s) نى قاچىلىماقچىمۇ؟"
+msgstr "ھازىر يېڭىلاش (%s) نى قاچىلىماقچىمۇ؟"
 
 msgid "Download Error"
 msgstr "چۈشۈرۈش خاتالىقى"
 
 msgid "Error checking version: %s"
-msgstr "تەكشۈرۈش خاتالىقى:% s"
+msgstr "تەكشۈرۈش خاتالىقى:%s"
 
 msgid "Exit"
 msgstr "چىقىش"
