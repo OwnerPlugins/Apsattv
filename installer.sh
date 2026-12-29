@@ -1,8 +1,8 @@
 #!/bin/bash
 ## setup command=wget -q --no-check-certificate https://raw.githubusercontent.com/Belfagor2005/Apsattv/main/installer.sh -O - | /bin/sh
 
-version='1.6'
-changelog='Fixed flickering on OpenPLi: opaque backgrounds already in the right size'
+version='1.7'
+changelog='Fixed flickering on OpenPLi; original pictures restored'
 TMPPATH=/tmp/Apsattv-install
 FILEPATH=/tmp/Apsattv-main.tar.gz
 

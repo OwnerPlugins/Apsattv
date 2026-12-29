@@ -1,6 +1,6 @@
 <h1 align="center">📺 Apsattv
 
-![Version](https://img.shields.io/badge/version-1.6-blue.svg)
+![Version](https://img.shields.io/badge/version-1.7-blue.svg)
 [![Enigma2](https://img.shields.io/badge/Enigma2-Plugin-ff6600.svg)](https://www.enigma2.net)
 [![Python](https://img.shields.io/badge/Python3--only-orange.svg)](https://www.python.org)
 [![Build](https://github.com/Belfagor2005/Apsattv/actions/workflows/pylint.yml/badge.svg)](https://github.com/Belfagor2005/Apsattv/actions/workflows/pylint.yml)
