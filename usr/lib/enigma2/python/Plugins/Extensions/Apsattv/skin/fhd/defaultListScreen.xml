@@ -4,9 +4,9 @@
     <widget name="name" position="220,130" size="970,50" font="Regular;30" halign="center" valign="center" foregroundColor="yellow" backgroundColor="#202020" transparent="0" zPosition="5" />
     <eLabel position="222,766" size="965,150" backgroundColor="#30000000" zPosition="1" />
     <eLabel position="1227,149" size="450,450" backgroundColor="#30000000" zPosition="1" />
-	<ePixmap position="0,0" size="1700,1080" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/Apsattv/skin/pic/main2.png" zPosition="-2" />
+	<ePixmap position="0,0" size="1700,1080" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/Apsattv/skin/pic/main2_1700x1080.png" zPosition="-2" />
 	<ePixmap position="1700,0" size="480,1080" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/Apsattv/skin/pic/pC.png" zPosition="-1" />
-    <ePixmap position="1230,150" size="450,450" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/Apsattv/skin/pic/icon.png" zPosition="4" scale="1" alphatest="blend" />
+    <ePixmap position="1230,150" size="450,450" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/Apsattv/skin/pic/icon_450x450.png" zPosition="4" scale="1" alphatest="blend" />
     <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/Apsattv/plugin.png" scale="stretch" alphatest="blend" position="220,26" size="160,70" zPosition="5" />
     <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/Apsattv/skin/pic/PayPal.png" position="613,951" size="156,75" zPosition="5" alphatest="on" />
     <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/Apsattv/skin/pic/qr-code.png" scale="1" position="229,772" size="140,140" zPosition="2" alphatest="on" />
