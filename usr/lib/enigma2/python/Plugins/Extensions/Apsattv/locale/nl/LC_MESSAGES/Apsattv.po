@@ -21,7 +21,7 @@ msgid "APSATTV Favorites List have been removed"
 msgstr "APSATTV-favorietenlijst is verwijderd"
 
 msgid "Back"
-msgstr "Rug"
+msgstr "Terug"
 
 msgid "Congrats! You already have the latest version..."
 msgstr "Gefeliciteerd! Je beschikt al over de nieuwste versie..."
@@ -36,7 +36,7 @@ msgid "Error checking version: %s"
 msgstr "Fout bij het controleren van versie: %s"
 
 msgid "Exit"
-msgstr "Uitgang"
+msgstr "Afsluiten"
 
 msgid "Export"
 msgstr "Exporteren"
@@ -54,7 +54,7 @@ msgid "Remove all APSATTV Favorite Bouquet?"
 msgstr "Alle APSATTV favoriete boeket verwijderen?"
 
 msgid "Search"
-msgstr "Zoekopdracht"
+msgstr "Zoeken"
 
 msgid "Update"
 msgstr ""

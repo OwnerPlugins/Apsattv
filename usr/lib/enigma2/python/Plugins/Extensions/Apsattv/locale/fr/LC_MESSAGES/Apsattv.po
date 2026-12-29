@@ -21,7 +21,7 @@ msgid "APSATTV Favorites List have been removed"
 msgstr "La liste des favoris APSATTV a été supprimée"
 
 msgid "Back"
-msgstr "Dos"
+msgstr "Retour"
 
 msgid "Congrats! You already have the latest version..."
 msgstr "Bravo! Vous disposez déjà de la dernière version..."
@@ -36,7 +36,7 @@ msgid "Error checking version: %s"
 msgstr "Erreur lors de la vérification de la version : %s"
 
 msgid "Exit"
-msgstr "Sortie"
+msgstr "Quitter"
 
 msgid "Export"
 msgstr "Exporter"

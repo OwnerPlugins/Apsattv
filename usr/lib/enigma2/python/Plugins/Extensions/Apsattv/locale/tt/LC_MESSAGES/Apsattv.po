@@ -26,13 +26,13 @@ msgid "Congrats! You already have the latest version..."
 msgstr "Котлыйбыз! Сезнең соңгы версиягез бар ..."
 
 msgid "Do you want to install update ( %s ) now?"
-msgstr "Сез хәзер яңарту (% s) урнаштырырга телисезме?"
+msgstr "Сез хәзер яңарту (%s) урнаштырырга телисезме?"
 
 msgid "Download Error"
 msgstr "Йөкләү хата"
 
 msgid "Error checking version: %s"
-msgstr "Версияне тикшерүдә хата:% s"
+msgstr "Версияне тикшерүдә хата:%s"
 
 msgid "Exit"
 msgstr "Чык"

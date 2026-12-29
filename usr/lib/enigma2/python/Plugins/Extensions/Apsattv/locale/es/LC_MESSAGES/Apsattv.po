@@ -36,7 +36,7 @@ msgid "Error checking version: %s"
 msgstr "Error al comprobar la versión: %s"
 
 msgid "Exit"
-msgstr "Salida"
+msgstr "Salir"
 
 msgid "Export"
 msgstr "Exportar"
